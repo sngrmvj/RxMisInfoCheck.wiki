@@ -48,7 +48,7 @@ The solution is to provide an application that helps general people to look for 
             - Azure Container Registry
             - Redis Service
         - For Browser extension and user script we are utilizing the backend deployed in the container apps.
-- CICD to this application is enabled to keep the image into container registry of Azure and spin up new revision of container apps 
+- CICD to this application is enabled in GitHub actions of this repo to keep the image into container registry of Azure and spin up new revision of container apps.
 
 
 
