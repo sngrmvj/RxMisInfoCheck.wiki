@@ -16,7 +16,7 @@ The solution is to provide an application that helps general people to look for 
 
 
 ## Architecture
-- ![Architecture Diagram](https://github.gatech.edu/vsanagaram3/Medical-Drug-Information/blob/main/assets/Architecture.png)
+- ![Architecture Diagram](https://github.com/sngrmvj/RxMisInfoCheck/blob/master/assets/Architecture.png)
 
 ## Web application
 - A web page provides us a better view of the search and details of the medical drug we search for. A bulk search of medical drugs is available. It is restricted to 5 items per search irrespective of the criteria.
@@ -76,16 +76,16 @@ The solution is to provide an application that helps general people to look for 
 
 ## Snapshots
 - **WebPage**
-    - ![Main Search Page](https://github.gatech.edu/vsanagaram3/Medical-Drug-Information/blob/main/assets/Main.png "Main Page preview")
-    - ![Bulk Search Page 1](https://github.gatech.edu/vsanagaram3/Medical-Drug-Information/blob/main/assets/Bulk_1.png "Bulk search preview")
-    - ![Bulk Search Page 2](https://github.gatech.edu/vsanagaram3/Medical-Drug-Information/blob/main/assets/Bulk_2.png "Bulk search result")
+    - ![Main Search Page](https://github.com/sngrmvj/RxMisInfoCheck/blob/master/assets/Main.png "Main Page preview")
+    - ![Bulk Search Page 1](https://github.com/sngrmvj/RxMisInfoCheck/blob/master/assets/Bulk_1.png "Bulk search preview")
+    - ![Bulk Search Page 2](https://github.com/sngrmvj/RxMisInfoCheck/blob/master/assets/Bulk_2.png "Bulk search result")
 - **Browser Extension**
-    - ![Browser Extension Drug Found](https://github.gatech.edu/vsanagaram3/Medical-Drug-Information/blob/main/assets/BEx-1.png "Browser Extensions Drug Found")
-    - ![Browser Extension Not Found](https://github.gatech.edu/vsanagaram3/Medical-Drug-Information/blob/main/assets/BEx-2.png "Browser Extensions Drug Not Found")
+    - ![Browser Extension Drug Found](https://github.com/sngrmvj/RxMisInfoCheck/blob/master/assets/BEx-1.png "Browser Extensions Drug Found")
+    - ![Browser Extension Not Found](https://github.com/sngrmvj/RxMisInfoCheck/blob/master/assets/BEx-2.png "Browser Extensions Drug Not Found")
 - **User Script**
-    - ![User Script 1](https://github.gatech.edu/vsanagaram3/Medical-Drug-Information/blob/main/assets/User-Script_1.png "User Script 1")
-    - ![User Script 2](https://github.gatech.edu/vsanagaram3/Medical-Drug-Information/blob/main/assets/User-Script_2.png "User Script 2")
-    - ![User Script 3](https://github.gatech.edu/vsanagaram3/Medical-Drug-Information/blob/main/assets/User-Script_3.png "User Script 3")
+    - ![User Script 1](https://github.com/sngrmvj/RxMisInfoCheck/blob/master/assets/User-Script_1.png "User Script 1")
+    - ![User Script 2](https://github.com/sngrmvj/RxMisInfoCheck/blob/master/assets/User-Script_2.png "User Script 2")
+    - ![User Script 3](https://github.com/sngrmvj/RxMisInfoCheck/blob/master/assets/User-Script_3.png "User Script 3")
 
 
 ## References
