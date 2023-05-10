@@ -69,8 +69,6 @@ The solution is to provide an application that helps general people to look for 
 
 
 ## Links
-- Web page 
-    - > https://bit.ly/3sWc4pR
 - Browser Extension 
     - > https://bit.ly/3UnBcSN
 
