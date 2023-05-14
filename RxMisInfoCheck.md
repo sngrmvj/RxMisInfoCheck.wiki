@@ -86,6 +86,8 @@ The solution is to provide an application that helps general people to look for 
     - ![User Script 2](https://github.com/sngrmvj/RxMisInfoCheck/blob/master/assets/User-Script_2.png "User Script 2")
     - ![User Script 3](https://github.com/sngrmvj/RxMisInfoCheck/blob/master/assets/User-Script_3.png "User Script 3")
 
+## Future Work
+- Scan of the medicine using google scan apis in the android or any other apis and check whether the medicine is fake or real
 
 ## References
 - > https://theconversation.com/misinformation-about-illicit-drugs-is-spreading-on-social-media-and-the-consequences-could-be-dangerous-146637
